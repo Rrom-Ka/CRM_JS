@@ -36,4 +36,16 @@
 1. **Клонируйте репозиторий:**
    ```bash
    git clone https://github.com/Rrom-Ka/CRM_JS.git
-   
+   ```
+2. **Перейдите в папку CRM_JS:**
+  ```bash
+  cd CRM_JS/
+  ```
+3. **Запуск сервера:**
+  ```bash
+  cd crm-backend/
+  node index
+  ``` 
+4. **Открыть приложение:**
+   файл CRM_JS/index.html открыть в браузере
+
